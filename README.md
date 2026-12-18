@@ -8,7 +8,7 @@
 
 **Read this in:** English (this page) · [Plain-English beginner guide](README.beginner.md) · [中文](README.zh.md)
 
-> If this project is useful to you, a ⭐ star on GitHub helps others find it and would mean a great deal to me, thanks for your support! If you'd like to support development directly, [Buy Me a Coffee](https://buymeacoffee.com/frjen) is always welcome too.
+> If this project is useful to you, a ⭐ star on GitHub helps others find it and would mean a great deal to me, thanks for your support!
 
 An AI-powered job application framework built on [Claude Code](https://claude.com/claude-code). Fill in your profile, and let Claude evaluate job postings, tailor your CV, write cover letters, and prepare you for interviews — with Australia-specific job discovery built in.
 
